@@ -1,0 +1,25 @@
+{
+  "name": "local-llm",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/LuniZunie/Local-LLM#readme",
+  "bugs": {
+    "url": "https://github.com/LuniZunie/Local-LLM/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LuniZunie/Local-LLM.git"
+  },
+  "license": "MIT",
+  "author": "LuniZunie",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node --env-file=server/.env server/index.js",
+    "new-secret": "node scripts/generate-secret.js && npm run sync-env",
+    "sync-env": "node scripts/sync-env.js -s server/.env -d client/.env"
+  },
+  "dependencies": {
+    "uuid": "^14.0.3",
+    "ws": "^8.23.1"
+  }
+}

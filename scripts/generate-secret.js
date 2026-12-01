@@ -1,0 +1,1 @@
+require("../client/modules/env.js").setEnv("SECRET", require("uuid").v7(), "server/.env");

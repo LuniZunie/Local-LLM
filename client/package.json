@@ -1,0 +1,22 @@
+{
+  "name": "local-llm-client",
+  "version": "1.0.0",
+  "description": "",
+  "license": "MIT",
+  "author": "LuniZunie",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --env-file=.env index.js --log-level info | pino-pretty",
+    "test": "node --env-file=.env index.js --log-level debug | pino-pretty",
+    "configure": "node scripts/set-env.js"
+  },
+  "dependencies": {
+    "pino": "^10.4.0",
+    "uuid": "^14.0.3",
+    "ws": "^8.23.1"
+  },
+  "devDependencies": {
+    "pino-pretty": "^13.2.0"
+  }
+}
